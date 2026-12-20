@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sesimarasin-hash.github.io/istiklaluni7/sitemap.xml
